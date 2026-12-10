@@ -20,6 +20,10 @@
 [submodule "jobqueue"]
 	path = jobqueue
 	url = https://github.com/cmmr/jobqueue
+[submodule "mieco"]
+	path = mieco
+	url = https://github.com/cmmr/mieco
+	registered = false
 [submodule "rbiom"]
 	path = rbiom
 	url = https://github.com/cmmr/rbiom

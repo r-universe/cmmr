@@ -4,5 +4,11 @@
     "url": "https://github.com/cmmr/interprocess",
     "via": ["jobqueue"],
     "from": "jobqueue"
+  },
+  {
+    "package": "mieco",
+    "url": "https://github.com/cmmr/mieco",
+    "via": ["rbiom"],
+    "from": "rbiom"
   }
 ]
